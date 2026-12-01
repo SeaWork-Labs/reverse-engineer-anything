@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "用 REA 逆向分析原生程序、.NET、Electron/JS、固件、浏览器扩展、APK 等二进制与打包产物，支持反编译、比对版本、还原架构与功能。"
+}
